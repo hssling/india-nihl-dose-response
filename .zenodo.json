@@ -1,0 +1,20 @@
+{
+  "title": "Occupational noise level, exposure duration and hearing loss among Indian workers: protocol and verified extraction dataset for a systematic review and Bayesian dose-response meta-analysis",
+  "upload_type": "software",
+  "description": "<p>Time-stamped public deposit of the analysis protocol (PROTOCOL_v1.md), search records, and the verified data-extraction sheet (35 included studies, 132 data rows; 19 excluded studies with coded reasons) for a systematic review and Bayesian dose-response meta-analysis of occupational noise-induced hearing loss in India. This is not a formal registry entry. Searching, screening and extraction were completed before the protocol was written; no pooled estimate, model or dose-response curve had been computed at deposit. Later changes are logged in docs/DEVIATIONS.md.</p>",
+  "creators": [
+    {
+      "name": "Siddalingaiah, H S",
+      "affiliation": "Department of Community Medicine, Shridevi Institute of Medical Sciences and Research Hospital, Tumakuru, Karnataka, India",
+      "orcid": "0000-0002-4771-8285"
+    },
+    {
+      "name": "Balakrishna, Savitha",
+      "affiliation": "Department of Otorhinolaryngology, Shridevi Institute of Medical Sciences and Research Hospital, Tumakuru, Karnataka, India"
+    }
+  ],
+  "keywords": ["noise-induced hearing loss", "occupational noise", "India", "dose-response meta-analysis", "systematic review", "protocol"],
+  "license": "MIT",
+  "version": "0.1.1-protocol",
+  "language": "eng"
+}

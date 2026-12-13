@@ -9,7 +9,7 @@ authors:
   - family-names: "Balakrishna"
     given-names: "Savitha"
     affiliation: "Department of Otorhinolaryngology, Shridevi Institute of Medical Sciences and Research Hospital, Tumakuru, India"
-version: "0.1.0-protocol"
+version: "0.1.1-protocol"
 date-released: "2026-12-13"
 license: MIT
 repository-code: "https://github.com/hssling/india-nihl-dose-response"

@@ -8,7 +8,7 @@ Medical Sciences and Research Hospital, Tumakuru, India.
 
 ## Status: please read
 
-Release `v0.1.0-protocol` is a **time-stamped public deposit of the analysis plan**. It is **not** a formal registry
+Release `v0.1.1-protocol` (archived on Zenodo) is a **time-stamped public deposit of the analysis plan**. It has the same protocol and data as `v0.1.0-protocol` (13 December 2026), which Zenodo failed to archive; v0.1.1 adds only Zenodo metadata (`.zenodo.json`). It is **not** a formal registry
 entry (PROSPERO, OSF Registries).
 - **What came before the deposit:** searching, screening and data extraction were completed before the protocol was
   written. That is why PROSPERO could not be used.
