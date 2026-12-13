@@ -11,6 +11,7 @@ authors:
     affiliation: "Department of Otorhinolaryngology, Shridevi Institute of Medical Sciences and Research Hospital, Tumakuru, India"
 version: "0.1.1-protocol"
 date-released: "2026-12-13"
+doi: "10.5281/zenodo.25159074"
 license: MIT
 repository-code: "https://github.com/hssling/india-nihl-dose-response"
 keywords:

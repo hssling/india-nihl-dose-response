@@ -1,5 +1,9 @@
 # Occupational noise and hearing loss among Indian workers: protocol and extraction dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25159074.svg)](https://doi.org/10.5281/zenodo.25159074)
+
+**Cite the protocol deposit as:** Siddalingaiah HS, Balakrishna S. Occupational noise level, exposure duration and hearing loss among Indian workers: protocol and verified extraction dataset for a systematic review and Bayesian dose-response meta-analysis (v0.1.1-protocol). Zenodo; 2026. doi:10.5281/zenodo.25159074
+
 Protocol, search records and verified data-extraction sheet for a systematic review and Bayesian dose–response
 meta-analysis of occupational noise-induced hearing loss in India.
 
