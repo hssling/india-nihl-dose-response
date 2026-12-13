@@ -1,0 +1,107 @@
+"""Check that the deposited extraction, protocol and inclusion rules agree with each other.
+
+1. Rebuilding the master sheet from the three batch sheets with src/02_merge_extraction.py gives exactly the
+   committed data_extraction/extraction_master_v1.csv.
+2. The study and row counts stated in PROTOCOL_v1.md match the master sheet.
+3. Only one prevalence/count arithmetic mismatch exists (study 08, an error in the source paper).
+4. The second-reviewer random sample in the protocol is reproduced by its stated seed.
+5. No source full texts are present in the repository.
+
+Needs only the Python standard library.  `python verify.py --selftest` corrupts one value in a temporary copy
+and confirms that check 1 catches it.
+"""
+import csv
+import glob
+import os
+import random
+import subprocess
+import sys
+import tempfile
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+MASTER = os.path.join(ROOT, "data_extraction", "extraction_master_v1.csv")
+PROTOCOL = os.path.join(ROOT, "PROTOCOL_v1.md")
+results = []
+
+
+def check(name, ok, detail=""):
+    results.append(ok)
+    print(f"{'PASS' if ok else 'FAIL'}  {name}{'  | ' + detail if detail else ''}")
+
+
+def rows(path):
+    return list(csv.DictReader(open(path, encoding="utf-8")))
+
+
+def rebuild(tmpdir):
+    out = os.path.join(tmpdir, "master_rebuilt.csv")
+    env = dict(os.environ, NIHL_MASTER_OUT=out)
+    p = subprocess.run([sys.executable, "-I", os.path.join(ROOT, "src", "02_merge_extraction.py")],
+                       env=env, capture_output=True, text=True)
+    if p.returncode != 0:
+        print(p.stdout, p.stderr)
+    return out
+
+
+def main(master_path=MASTER):
+    with tempfile.TemporaryDirectory() as td:
+        rebuilt = rows(rebuild(td))
+    committed = rows(master_path)
+    check("1 master sheet rebuilds identically from the batch sheets", rebuilt == committed,
+          f"{len(committed)} rows")
+
+    inc = [r for r in committed if r["include"] == "yes"]
+    exc_studies = {r["study_no"] for r in committed if r["include"] == "no"}
+    inc_studies = {r["study_no"] for r in inc}
+    dose = [r for r in inc if (r["noise_mean_dBA"] or r["noise_low_dBA"]) and r["prev_hl_pct"] and r["n"]]
+    yrs = [r for r in inc if "exposure_years_stratum" in r["flags"] and r["prev_hl_pct"] and r["n"]]
+    got = (len(inc_studies), len(exc_studies), len(inc), len(dose), len({r["study_no"] for r in dose}),
+           len(yrs), len({r["study_no"] for r in yrs}))
+    check("2a counts: studies in/out, rows, dose rows/studies, years rows/studies",
+          got == (35, 19, 132, 68, 25, 37, 9), str(got))
+    proto = open(PROTOCOL, encoding="utf-8").read()
+    check("2b protocol states the same counts",
+          "35 included studies (132 data rows)" in proto and "19 excluded studies" in proto)
+
+    bad = []
+    for r in inc:
+        if r["n"] and r["n_hl"] and r["prev_hl_pct"]:
+            if abs(100 * float(r["n_hl"]) / float(r["n"]) - float(r["prev_hl_pct"])) > 1.0:
+                bad.append(r["study_no"])
+    check("3 only the known source-paper arithmetic error (study 08)", bad == ["08"], str(bad))
+
+    primary = sorted({r["study_no"] for r in inc if r["source_type"] != "secondary_review"})
+    rng = random.Random(20261213)
+    a = sorted(rng.sample(primary, 8))
+    b = sorted(rng.sample(sorted(exc_studies), 4))
+    want_a = ["19", "23", "27", "28", "33", "36", "43", "P43073918"]
+    want_b = ["01", "07", "37", "P36408437"]
+    check("4 second-reviewer sample reproduces from seed 20261213", (a, b) == (want_a, want_b), f"{a} {b}")
+
+    stray = [f for f in glob.glob(os.path.join(ROOT, "**", "*"), recursive=True)
+             if f.lower().endswith((".pdf", ".xml")) or os.sep + "fulltexts" + os.sep in f]
+    check("5 no source full texts in the repository", not stray, str(stray[:3]))
+
+    print(f"\n{sum(results)}/{len(results)} checks passed")
+    return 0 if all(results) else 1
+
+
+def selftest():
+    data = rows(MASTER)
+    i = next(k for k, r in enumerate(data) if r["include"] == "yes" and r["n"])
+    data[i]["n"] = str(int(float(data[i]["n"])) + 1)
+    with tempfile.TemporaryDirectory() as td:
+        bad = os.path.join(td, "tampered.csv")
+        with open(bad, "w", encoding="utf-8", newline="") as fh:
+            w = csv.DictWriter(fh, fieldnames=list(data[0].keys()))
+            w.writeheader()
+            w.writerows(data)
+        print("selftest: running checks on a copy with one n changed (check 1 must FAIL)\n")
+        rc = main(bad)
+    caught = rc == 1 and results[0] is False
+    print(f"\nselftest {'PASSED: tampering was caught' if caught else 'FAILED: tampering not caught'}")
+    return 0 if caught else 1
+
+
+if __name__ == "__main__":
+    sys.exit(selftest() if "--selftest" in sys.argv else main())
