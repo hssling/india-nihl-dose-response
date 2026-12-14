@@ -139,13 +139,23 @@ def main():
           "- **Interval reading (95% credible interval excludes zero):** "
           + ("met in every available analysis." if not strict_fail else "not met in " + str(len(strict_fail))
              + " analysis/analyses: " + " | ".join(strict_fail) + ".")]
-    L += ["", "## Not yet done", "",
-          "- **ISO 1999 observed-to-expected comparison (8.4):** needs ISO 1999:2013, or a cited peer-reviewed "
-          "implementation of its equations.",
+    lfkp = os.path.join(RES, "lfk_prevalence.json")
+    if os.path.exists(lfkp):
+        lk = json.load(open(lfkp, encoding="utf-8"))
+        L += ["", "## LFK index (8.6, exploratory)", "",
+              f"Prevalence set, logit prevalence: LFK {lk['all']['lfk']:.2f} ({lk['all']['interpretation']}, k = {lk['all']['k']}); "
+              f"studies not at high risk of bias only: {lk['sa10_low_risk_only']['lfk']:.2f} "
+              f"({lk['sa10_low_risk_only']['interpretation']}, k = {lk['sa10_low_risk_only']['k']}). "
+              "A positive value means smaller (less precise) studies report higher prevalence. Computed with a port of "
+              "lfkindex() from the R package metasens (`src/18_lfk_index.py`). The LFK index does not reliably detect "
+              "small-study effects (Schwarzer, Rucker and Semaca 2024), and with I-squared near 99% the asymmetry is as "
+              "likely to reflect real differences between workplaces as missing studies."]
+    L += ["", "## Not done", "",
+          "- **ISO 1999 observed-to-expected comparison (8.4):** not done; see `docs/DEVIATIONS.md`. Only 11 dose rows "
+          "(3 studies) use a pure-tone-average definition, none reports age by row, and ISO 1999:2013 was not available.",
           *([] if rob_status().startswith("final") else [
           "- **Risk-of-bias appraisal (section 6):** Reviewer 2's independent appraisal, then reconciliation "
-          "(`src/16_rob_reviewer1_and_compare.py compare`), then SA10 rerun."]),
-          "- **LFK index (8.6)** for the prevalence set (funnel plot and Egger-type test done)."]
+          "(`src/16_rob_reviewer1_and_compare.py compare`), then SA10 rerun."])]
     out = os.path.join(HERE, "..", "docs", "RESULTS_SUMMARY.md")
     open(out, "w", encoding="utf-8").write("\n".join(L) + "\n")
     print(f"written {out} ({len(L)} lines)")

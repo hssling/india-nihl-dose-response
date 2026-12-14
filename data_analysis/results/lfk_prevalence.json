@@ -1,0 +1,12 @@
+{
+ "all": {
+  "k": 32,
+  "lfk": 2.671,
+  "interpretation": "major asymmetry"
+ },
+ "sa10_low_risk_only": {
+  "k": 13,
+  "lfk": 2.439,
+  "interpretation": "major asymmetry"
+ }
+}

@@ -143,6 +143,10 @@ def rob_checks():
     dose = {r["study_no"] for r in rows(os.path.join(da, "dose_set.csv"))}
     n = json.load(open(os.path.join(da, "results", "real_primary_sa10.json"), encoding="utf-8"))["n_studies"]
     check("10 SA10 fit used the dose set minus the final high-risk studies", n == len(dose - high), f"{n} vs {len(dose - high)}")
+    m18 = load_src("18_lfk_index.py")
+    lk = json.load(open(os.path.join(da, "results", "lfk_prevalence.json"), encoding="utf-8"))
+    v, _ = m18.lfk(*m18.effects(rows(os.path.join(da, "prevalence_set.csv"))))
+    check("11 LFK index reproduces from the prevalence set", round(v, 3) == lk["all"]["lfk"], f"{v:.3f} vs {lk['all']['lfk']}")
 
 
 def selftest():

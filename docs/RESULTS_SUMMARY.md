@@ -81,7 +81,10 @@ The protocol calls the conclusion robust if "the direction of β and the sign of
 - **Point-estimate reading (posterior median):** met in every available analysis, including all leave-one-out fits.
 - **Interval reading (95% credible interval excludes zero):** not met in 1 analysis/analyses: SA11: Random slopes: b 0.070 (-0.003 to 0.148), P(b > 0) = 0.97; contrast 8.0 (-0.4 to 16.8) pp.
 
-## Not yet done
+## LFK index (8.6, exploratory)
 
-- **ISO 1999 observed-to-expected comparison (8.4):** needs ISO 1999:2013, or a cited peer-reviewed implementation of its equations.
-- **LFK index (8.6)** for the prevalence set (funnel plot and Egger-type test done).
+Prevalence set, logit prevalence: LFK 2.67 (major asymmetry, k = 32); studies not at high risk of bias only: 2.44 (major asymmetry, k = 13). A positive value means smaller (less precise) studies report higher prevalence. Computed with a port of lfkindex() from the R package metasens (`src/18_lfk_index.py`). The LFK index does not reliably detect small-study effects (Schwarzer, Rucker and Semaca 2024), and with I-squared near 99% the asymmetry is as likely to reflect real differences between workplaces as missing studies.
+
+## Not done
+
+- **ISO 1999 observed-to-expected comparison (8.4):** not done; see `docs/DEVIATIONS.md`. Only 11 dose rows (3 studies) use a pure-tone-average definition, none reports age by row, and ISO 1999:2013 was not available.
