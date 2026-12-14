@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use this protocol or extraction dataset, please cite it as below."
-title: "Occupational noise level, exposure duration and hearing loss among Indian workers: protocol, double-checked extraction dataset and analysis code for a systematic review and Bayesian dose-response meta-analysis"
+message: "If you use this dataset or code, please cite it as below."
+title: "Occupational noise level, exposure duration and hearing loss among Indian workers: data, code and results of a systematic review and Bayesian dose-response meta-analysis"
 authors:
   - family-names: "Siddalingaiah"
     given-names: "H S"
@@ -9,9 +9,9 @@ authors:
   - family-names: "Balakrishna"
     given-names: "Savitha"
     affiliation: "Department of Otorhinolaryngology, Shridevi Institute of Medical Sciences and Research Hospital, Tumakuru, India"
-version: "0.2.0"
+version: "0.2.1"
 date-released: "2026-12-14"
-doi: "10.5281/zenodo.25180798"
+doi: "10.5281/zenodo.25159073"
 license: MIT
 repository-code: "https://github.com/hssling/india-nihl-dose-response"
 keywords:

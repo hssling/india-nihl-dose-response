@@ -1,7 +1,7 @@
 {
-  "title": "Occupational noise level, exposure duration and hearing loss among Indian workers: protocol, double-checked extraction dataset and analysis code for a systematic review and Bayesian dose-response meta-analysis",
+  "title": "Occupational noise level, exposure duration and hearing loss among Indian workers: data, code and results of a systematic review and Bayesian dose-response meta-analysis",
   "upload_type": "software",
-  "description": "<p>Version 0.2.0 (14 December 2026) of the public deposit for a systematic review and Bayesian dose-response meta-analysis of occupational noise-induced hearing loss in India. It adds to the protocol deposit (v0.1.1-protocol, doi:10.5281/zenodo.25159074) the corrected extraction sheet after independent double extraction by a second reviewer and a final audit (34 included studies, 147 data rows; 20 excluded), every correction written as code and logged with its reason (docs/DEVIATIONS.md), the analysis datasets built by the protocol's rules, and the analysis code tested on simulated outcomes. No model had been run on the real outcomes at this release.</p>",
+  "description": "<p>Version 0.2.1 (14 December 2026) of the public deposit for a systematic review and Bayesian dose-response meta-analysis of occupational noise-induced hearing loss in India. It is the version that accompanies the submitted manuscript. It adds to the pre-analysis deposit (v0.2.0, doi:10.5281/zenodo.25180798; protocol v0.1.1-protocol, doi:10.5281/zenodo.25159074) the real-outcome model fits (main, 15 sensitivity analyses, leave-one-out), pooled prevalence and comparison-group estimates, frequentist checks, the LFK index, the two reviewers' risk-of-bias appraisals with their reconciliation, the figures script, and all later corrections logged with dates and reasons in docs/DEVIATIONS.md. verify.py re-checks the chain from the frozen first extraction to the reported results (12 checks).</p>",
   "creators": [
     {
       "name": "Siddalingaiah, H S",
@@ -19,9 +19,10 @@
     "India",
     "dose-response meta-analysis",
     "systematic review",
-    "protocol"
+    "risk of bias",
+    "Bayesian hierarchical model"
   ],
   "license": "MIT",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "language": "eng"
 }
