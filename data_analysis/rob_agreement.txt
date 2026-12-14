@@ -1,0 +1,16 @@
+Q1: agreement 97% (n=30), kappa 0.00
+Q2: agreement 70% (n=30), kappa 0.50
+Q3: agreement 93% (n=30), kappa 0.82
+Q4: agreement 87% (n=30), kappa 0.52
+Q5: agreement 43% (n=30), kappa 0.07
+Q6: agreement 93% (n=30), kappa 0.86
+Q7: agreement 80% (n=30), kappa 0.51
+Q8: agreement 60% (n=30), kappa 0.27
+Q9: agreement 83% (n=30), kappa 0.47
+N1: agreement 80% (n=30), kappa 0.69
+N2a: agreement 77% (n=30), kappa 0.55
+N2b: agreement 87% (n=30), kappa 0.59
+N2c: agreement 83% (n=30), kappa 0.64
+N3: agreement 67% (n=30), kappa 0.37
+Overall: agreement 79% (420 judgements), kappa 0.64
+SA10 high-risk classification agrees for 25 of 30 studies

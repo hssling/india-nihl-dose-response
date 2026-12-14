@@ -1,0 +1,4 @@
+GLMM noise slope: b = 0.075 (95% CI 0.060 to 0.090), OR per dB 1.078; tau = 1.36; 18 studies, 53 rows; max |gradient| 8.6e-03
+GLMM years slope: b = 0.095 (95% CI 0.083 to 0.108) per year; 8 studies, 52 rows; max |gradient| 1.2e-02
+Contrast set (DerSimonian-Laird): OR 9.21 (4.20 to 20.20), I2 88%, k = 11; Egger t = 2.43, p = 0.038
+Prevalence set (exploratory): DL pooled 49.3%, I2 97%, k = 32; Egger-type t = 1.80, p = 0.082

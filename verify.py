@@ -99,13 +99,50 @@ def main(master_path=MASTER):
         sets = os.path.join(td, "sets")
         subprocess.run([sys.executable, "-I", os.path.join(ROOT, "src", "10_build_analysis_sets.py")],
                        env=dict(os.environ, NIHL_MASTER_V2=MASTER_V2, NIHL_SETS_OUT=sets), capture_output=True, text=True)
-        names = sorted(os.path.basename(f) for f in glob.glob(os.path.join(ROOT, "data_analysis", "*.csv")))
+        names = sorted(os.path.basename(f) for f in glob.glob(os.path.join(ROOT, "data_analysis", "*.csv"))
+                       if not os.path.basename(f).startswith("rob_"))
         diff = [n for n in names if not os.path.exists(os.path.join(sets, n))
                 or rows(os.path.join(sets, n)) != rows(os.path.join(ROOT, "data_analysis", n))]
         check("7 analysis sets rebuild identically from v2", bool(names) and not diff, f"{len(names)} files; differ {diff}")
 
+    rob_checks()
     print(f"\n{sum(results)}/{len(results)} checks passed")
     return 0 if all(results) else 1
+
+
+def load_src(name):
+    import importlib.util
+    spec = importlib.util.spec_from_file_location(name.replace(".py", ""), os.path.join(ROOT, "src", name))
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+def rob_checks():
+    """Risk of bias: the final appraisal follows from Reviewer 1 + the settled disagreements, and SA10 used it."""
+    import json
+    da = os.path.join(ROOT, "data_analysis")
+    m16, m17 = load_src("16_rob_reviewer1_and_compare.py"), load_src("17_settle_rob.py")
+    r1 = {r["study_no"]: r for r in rows(os.path.join(da, "rob_reviewer1.csv"))}
+    res = rows(os.path.join(da, "rob_resolutions.csv"))
+    want = {(r["study_no"], r["item"]): m17.OVERRIDES.get((r["study_no"], r["item"]), (r["reviewer1"],))[0] for r in res}
+    got = {(r["study_no"], r["item"]): r["settled"] for r in res}
+    check("8 every disagreement is settled by the rule in src/17 (Reviewer 1 unless a logged override)",
+          want == got and all(got[k] != "" for k in got), f"{len(res)} disagreements")
+    final = rows(os.path.join(da, "rob_final.csv"))
+    bad = []
+    for f in final:
+        for k in m16.ITEMS:
+            if f[k] != got.get((f["study_no"], k), r1[f["study_no"]][k]):
+                bad.append((f["study_no"], k))
+        if f["high_risk_sa10"] != m16.high_risk(f):
+            bad.append((f["study_no"], "SA10"))
+    high = {f["study_no"] for f in final if f["high_risk_sa10"] == "HIGH"}
+    check("9 rob_final = Reviewer 1 + settled answers; SA10 rule applied; 30 studies, 16 high risk",
+          not bad and len(final) == 30 and len(high) == 16, f"{bad[:5]} high={len(high)}")
+    dose = {r["study_no"] for r in rows(os.path.join(da, "dose_set.csv"))}
+    n = json.load(open(os.path.join(da, "results", "real_primary_sa10.json"), encoding="utf-8"))["n_studies"]
+    check("10 SA10 fit used the dose set minus the final high-risk studies", n == len(dose - high), f"{n} vs {len(dose - high)}")
 
 
 def selftest():

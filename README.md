@@ -18,6 +18,8 @@ Medical Sciences and Research Hospital, Tumakuru, India.
 - **`v0.1.1-protocol`** (13 December 2026, doi:10.5281/zenodo.25159074) is the time-stamped public deposit of the analysis plan and the first-reviewer extraction sheet (`extraction_master_v1.csv`). It is not a formal registry entry. Searching, screening and extraction were completed before the protocol was written. No pooled estimate, model or curve had been computed.
 - **`v0.2.0`** (14 December 2026, doi:10.5281/zenodo.25180798) adds the corrected extraction sheet (`extraction_master_v2.csv`). It also adds the analysis datasets built from it and the analysis code, tested on simulated outcomes only. **No model had been run on the real outcomes at this release.**
 
+- **After v0.2.0 (main branch, 14 December 2026):** the analysis was run on the real outcomes, and the risk-of-bias appraisal was done by two reviewers and reconciled. Results are in [`docs/RESULTS_SUMMARY.md`](docs/RESULTS_SUMMARY.md); the appraisal is in [`docs/ROB_AGREEMENT.md`](docs/ROB_AGREEMENT.md). Neither is in a release yet.
+
 **How v2 differs from v1:**
 - **Second review:** a second reviewer (SB) independently re-extracted every included primary study in two rounds, and re-screened a sample of exclusions.
 - **Final check:** all data rows were then audited automatically and re-read independently.
@@ -43,6 +45,8 @@ Protocol details are in section 0 of [`PROTOCOL_v1.md`](PROTOCOL_v1.md).
 | `docs/SECOND_REVIEW_AGREEMENT.md`, `docs/FINAL_EXTRACTION_CHECK_FOR_RESOLUTION.md` | Agreement report and the final-check decisions |
 | `src/10_build_analysis_sets.py`, `data_analysis/*.csv` | Protocol section-7 analysis sets and definition categories |
 | `src/11_dose_response_model.py`, `docs/MODEL_SIMULATION_CHECK.md` | Bayesian models (NumPyro); simulated-outcome recovery check |
+| `src/11_*`–`src/14_*`, `data_analysis/results/`, `docs/RESULTS_SUMMARY.md` | Real-outcome fits (main, sensitivity, leave-one-out), pooled prevalence and contrasts, frequentist checks, results summary |
+| `docs/ROB_APPRAISAL_GUIDE.md`, `src/16_*`, `src/17_*`, `data_analysis/rob_*` | Risk-of-bias rules, both reviewers' answers (Reviewer 1 with evidence quotes), the settled disagreements and the final appraisal |
 | `verify.py` | Consistency checks (run on every push) |
 
 **Full texts are not included.** Source articles are not redistributed, for copyright reasons. Each data row

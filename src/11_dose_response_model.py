@@ -32,9 +32,59 @@ SETS = os.path.join(HERE, "..", "data_analysis")
 DEFS = ["PTA", "HF", "other"]
 
 
-def load(model):
+SA_DESC = {   # protocol section 9 (+14, 15 added 2026-12-14). 6, 11, 12 are model options, 10 needs risk-of-bias data.
+    1: "drop abstract-only rows", 3: "drop OCR-scanned study 42", 4: "drop low-reliability rows",
+    5: "studies with >=2 noise levels only", 10: "drop high risk of bias (rob_final.csv)", 7: "add single-bound rows at their bound", 8: "PTA definition only",
+    9: "drop military (14) and BERA-only (22)", 14: "add tea pilot P36408437 (possible overlap)",
+    15: "study 43 arithmetic-average noise (79.3 / 90.2 dB)",
+}
+
+
+def apply_sa(rows, sa, model):
+    if sa is None:
+        return rows
+    key = "L" if model in ("primary", "split") else "years"
+    if sa == 1:
+        rows = [r for r in rows if r["source_type"] != "abstract_only"]
+    elif sa == 3:
+        rows = [r for r in rows if r["study_no"] != "42"]
+    elif sa == 4:
+        rows = [r for r in rows if "low_reliability" not in r["flags"]]
+    elif sa == 5:
+        lv = {}
+        for r in rows:
+            lv.setdefault(r["study_no"], set()).add(r[key])
+        rows = [r for r in rows if len(lv[r["study_no"]]) >= 2]
+    elif sa == 7 and model in ("primary", "split"):
+        extra = list(csv.DictReader(open(os.path.join(SETS, "dose_set_single_bound.csv"), encoding="utf-8")))
+        for r in extra:
+            r["L_low"] = r["L_high"] = ""
+        rows = rows + extra
+    elif sa == 8:
+        rows = [r for r in rows if r["definition"] == "PTA"]
+    elif sa == 9:
+        rows = [r for r in rows if r["study_no"] not in ("14", "22")]
+    elif sa == 14 and model in ("primary", "split"):   # pilot rows with a measured Leq8h (CTC room, packing room)
+        m = os.path.join(SETS, "..", "data_extraction", "extraction_master_v2.csv")
+        for r in csv.DictReader(open(m, encoding="utf-8")):
+            if r["study_no"] == "P36408437" and r["n_hl"] and r["noise_mean_dBA"]:
+                rows = rows + [dict(study_no=r["study_no"], n=r["n"], cases=r["n_hl"], definition="other",
+                                    L=r["noise_mean_dBA"], L_low=r["noise_low_dBA"], L_high=r["noise_high_dBA"])]
+    elif sa == 10:   # drop studies at high risk on noise measurement or audiometric conditions (rob_final.csv)
+        rob = os.path.join(SETS, "rob_final.csv")
+        high = {r["study_no"] for r in csv.DictReader(open(rob, encoding="utf-8")) if r["high_risk_sa10"] == "HIGH"}
+        rows = [r for r in rows if r["study_no"] not in high]
+    elif sa == 15 and model in ("primary", "split"):
+        new = {"Saw mill": "79.3", "Printing press": "90.2"}
+        rows = [dict(r, L=next((v for k, v in new.items() if r["group"].startswith(k)), r["L"]), L_low="", L_high="")
+                if r["study_no"] == "43" else r for r in rows]
+    return rows
+
+
+def load(model, sa=None, drop=None):
     name = "years_set.csv" if model in ("years", "nil") else "dose_set.csv"
     rows = list(csv.DictReader(open(os.path.join(SETS, name), encoding="utf-8")))
+    rows = [r for r in apply_sa(rows, sa, model) if r["study_no"] != drop]
     if model == "nil":
         rows = [r for r in rows if r["NIL"]]
     studies = sorted({r["study_no"] for r in rows})
@@ -120,6 +170,7 @@ def summarise(post):
     if "sigma_b" in post:
         s["sigma_b"] = q(np.asarray(post["sigma_b"]))
     s["OR_per_dB"] = q(np.exp(np.asarray(post["b"])))
+    s["P_b_gt_0"] = float(np.mean(np.asarray(post["b"]) > 0))
     return s
 
 
@@ -131,8 +182,10 @@ def main():
     ap.add_argument("--latent-L", action="store_true")
     ap.add_argument("--prior-scale", type=float, default=1.0)
     ap.add_argument("--seed", type=int, default=1)
+    ap.add_argument("--sa", type=int, default=None, help="data sensitivity analysis number (see SA_DESC)")
+    ap.add_argument("--drop-study", default=None, help="leave one study out (SA13)")
     a = ap.parse_args()
-    d = load(a.model)
+    d = load(a.model, a.sa, a.drop_study)
     kw = dict(split=a.model == "split", random_slopes=a.random_slopes, latent=a.latent_L, ps=a.prior_scale)
     truth = None
     if a.real:
@@ -149,7 +202,8 @@ def main():
                n_studies=d["n_study"], summary=summarise(post), contrasts=contrasts(post, a.model),
                diagnostics=diagnostics(m, ["mu", "tau", "b", "g", "b_between", "sigma_b"]), truth=truth)
     tag = f"{'real' if a.real else 'sim'}_{a.model}{'_rs' if a.random_slopes else ''}{'_latent' if a.latent_L else ''}" \
-          f"{'' if a.prior_scale == 1 else f'_ps{a.prior_scale:g}'}"
+          f"{'' if a.prior_scale == 1 else f'_ps{a.prior_scale:g}'}{'' if a.sa is None else f'_sa{a.sa}'}" \
+          f"{'' if a.drop_study is None else f'_loo{a.drop_study}'}"
     os.makedirs(os.path.join(SETS, "results"), exist_ok=True)
     json.dump(res, open(os.path.join(SETS, "results", f"{tag}.json"), "w"), indent=1)
     print(json.dumps({k: res[k] for k in ("mode", "model", "n_rows", "n_studies", "summary", "diagnostics", "truth")}, indent=1))
