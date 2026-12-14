@@ -1,0 +1,12 @@
+study_no,author,year,n_exp,cases_exp,n_ctrl,cases_ctrl,definition
+P23634321,Bhumika,2013,276,17,276,0,HF
+P42891279,Bandyopadhyay,2026,273,86,39,4,HF
+05,Dube,2011,200,188,50,11,HF
+14,Nair,2009,760,199,480,60,other
+4,Dasgupta,2009,235,82,43,3,other
+24,Ranga,2014,78,34,22,4,HF
+25,Solanki,2012,50,42,50,8,other
+33,Kumar,2005,50,24,50,15,other
+36,Dewangan,2023,30,15,30,3,HF
+38,Patel,2008,160,101,50,8,HF
+41,Narasimhan,2022,107,77,82,5,PTA

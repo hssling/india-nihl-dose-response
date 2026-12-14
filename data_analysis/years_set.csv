@@ -1,0 +1,53 @@
+study_no,author,year,group,is_control,n,cases,definition,age,sector,flags,source_type,noise_metric,years,L,NIL
+05,Dube,2011,Exposure >10 y,0,45,43,HF,,Cotton ginning,overlaps_other_rows;exposure_years_stratum,full_text,range_only,15.0,97.5,109.26
+09,Kerketta,2012,Experience 0-5 y,0,2,0,HF,37.5,Open-cast chromite mine,overlaps_other_rows;exposure_years_stratum,full_text,not_measured,2.5,,
+09,Kerketta,2012,Experience 5-10 y,0,56,2,HF,35.21,Open-cast chromite mine,overlaps_other_rows;exposure_years_stratum,full_text,not_measured,7.5,,
+09,Kerketta,2012,Experience 10-15 y,0,174,19,HF,39.73,Open-cast chromite mine,overlaps_other_rows;exposure_years_stratum,full_text,not_measured,12.5,,
+09,Kerketta,2012,Experience 15-20 y,0,127,29,HF,44.91,Open-cast chromite mine,overlaps_other_rows;exposure_years_stratum,full_text,not_measured,17.5,,
+09,Kerketta,2012,Experience 20-25 y,0,59,12,HF,47.73,Open-cast chromite mine,overlaps_other_rows;exposure_years_stratum,full_text,not_measured,22.5,,
+09,Kerketta,2012,Experience 25-30 y,0,29,6,HF,51.0,Open-cast chromite mine,overlaps_other_rows;exposure_years_stratum,full_text,not_measured,27.5,,
+09,Kerketta,2012,Experience 30-35 y,0,45,8,HF,54.67,Open-cast chromite mine,overlaps_other_rows;exposure_years_stratum,full_text,not_measured,32.5,,
+09,Kerketta,2012,Experience >35 y,0,8,7,HF,55.63,Open-cast chromite mine,overlaps_other_rows;exposure_years_stratum,full_text,not_measured,40.0,,
+11,Subramaniam,2024,Service <5 y,0,10,2,HF,,Power loom weaving (textile),low_reliability;exposure_years_stratum;overlaps_other_rows,full_text,not_measured,2.5,,
+11,Subramaniam,2024,Service 6-10 y,0,35,30,HF,,Power loom weaving (textile),low_reliability;exposure_years_stratum;overlaps_other_rows,full_text,not_measured,8.0,,
+11,Subramaniam,2024,Service 11-15 y,0,53,50,HF,,Power loom weaving (textile),low_reliability;exposure_years_stratum;overlaps_other_rows,full_text,not_measured,13.0,,
+11,Subramaniam,2024,Service >15 y,0,25,22,HF,,Power loom weaving (textile),low_reliability;exposure_years_stratum;overlaps_other_rows,full_text,not_measured,20.0,,
+14,Nair,2009,"Technical trades, service 0-9 y",0,209,24,other,,Military (Indian Air Force personnel),overlaps_other_rows;exposure_years_stratum,full_text,not_measured,4.5,,
+14,Nair,2009,"Technical trades, service 10-19 y",0,272,65,other,,Military (Indian Air Force personnel),overlaps_other_rows;exposure_years_stratum,full_text,not_measured,14.5,,
+14,Nair,2009,"Technical trades, service 20-29 y",0,210,75,other,,Military (Indian Air Force personnel),overlaps_other_rows;exposure_years_stratum,full_text,not_measured,24.5,,
+14,Nair,2009,"Technical trades, service 30+ y",0,69,35,other,,Military (Indian Air Force personnel),overlaps_other_rows;exposure_years_stratum,full_text,not_measured,35.0,,
+18,Norman,2023,Years of work <=10,0,550,94,PTA,,Spinning mills (textile),overlaps_other_rows;exposure_years_stratum,full_text,not_measured,5.0,,
+18,Norman,2023,Years of work >10,0,317,184,PTA,,Spinning mills (textile),overlaps_other_rows;exposure_years_stratum,full_text,not_measured,15.0,,
+40,Tripathy,2017,Operator | exposure 5-10 y,0,9,5,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,7.5,100.0,108.75
+40,Tripathy,2017,Operator | exposure 10-15 y,0,24,14,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,12.5,100.0,110.97
+40,Tripathy,2017,Operator | exposure 15-20 y,0,12,12,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,17.5,100.0,112.43
+40,Tripathy,2017,Operator | exposure 20-25 y,0,8,8,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,22.5,100.0,113.52
+40,Tripathy,2017,"Operator | exposure 25-40 y (pooled 25-30,30-35,35-40)",0,4,4,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,32.5,100.0,115.12
+40,Tripathy,2017,Charge man | exposure 15-20 y,0,7,0,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,17.5,82.5,94.93
+40,Tripathy,2017,Charge man | exposure 20-25 y,0,6,0,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,22.5,82.5,96.02
+40,Tripathy,2017,Charge man | exposure 25-30 y,0,24,10,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,27.5,82.5,96.89
+40,Tripathy,2017,Charge man | exposure 30-35 y,0,16,12,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,32.5,82.5,97.62
+40,Tripathy,2017,Charge man | exposure 35-40 y,0,5,5,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,37.5,82.5,98.24
+40,Tripathy,2017,Foreman | exposure 5-10 y,0,3,0,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,7.5,82.5,91.25
+40,Tripathy,2017,Foreman | exposure 10-15 y,0,9,0,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,12.5,82.5,93.47
+40,Tripathy,2017,Foreman | exposure 15-20 y,0,5,0,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,17.5,82.5,94.93
+40,Tripathy,2017,Foreman | exposure 20-25 y,0,3,0,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,22.5,82.5,96.02
+40,Tripathy,2017,Foreman | exposure 25-30 y,0,4,3,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,27.5,82.5,96.89
+40,Tripathy,2017,GET | exposure 3-5 y,0,11,0,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,4.0,82.5,88.52
+40,Tripathy,2017,GET | exposure 5-10 y,0,1,0,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,7.5,82.5,91.25
+40,Tripathy,2017,Technician | exposure 3-5 y,0,15,0,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,4.0,82.5,88.52
+40,Tripathy,2017,Technician | exposure 5-10 y,0,37,0,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,7.5,82.5,91.25
+40,Tripathy,2017,Technician | exposure 10-15 y,0,23,2,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,12.5,82.5,93.47
+40,Tripathy,2017,Technician | exposure 15-20 y,0,11,4,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,17.5,82.5,94.93
+40,Tripathy,2017,Technician | exposure 25-30 y,0,3,3,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,27.5,82.5,96.89
+40,Tripathy,2017,Technician | exposure 30-35 y,0,3,3,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,32.5,82.5,97.62
+40,Tripathy,2017,SRM | exposure 15-20 y,0,2,0,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,range_only,17.5,82.5,94.93
+40,Tripathy,2017,Blaster | exposure 10-15 y,0,2,0,PTA,,opencast bauxite mine,overlaps_other_rows;exposure_years_stratum,full_text,not_measured,12.5,,
+41,Narasimhan,2022,"Mill workers, exposure <=10 y",0,27,18,PTA,,rice and flour mills,exposure_years_stratum,full_text,range_only,6.0,81.05,88.83
+41,Narasimhan,2022,"Mill workers, exposure 11-20 y",0,32,21,PTA,,rice and flour mills,exposure_years_stratum,full_text,range_only,15.5,81.05,92.95
+41,Narasimhan,2022,"Mill workers, exposure 21-30 y",0,27,19,PTA,,rice and flour mills,exposure_years_stratum,full_text,range_only,25.5,81.05,95.12
+41,Narasimhan,2022,"Mill workers, exposure >30 y",0,21,19,PTA,,rice and flour mills,exposure_years_stratum,full_text,range_only,39.0,81.05,96.96
+42,Singh,1999,"Traffic constables, < 2 y service",0,63,38,other,,"traffic police (constables, Pune traffic branch)",ocr_scan;exposure_years_stratum,ocr_scan,range_only,1.0,77.5,77.5
+42,Singh,1999,"Traffic constables, 2-4 y",0,229,194,other,,"traffic police (constables, Pune traffic branch)",ocr_scan;exposure_years_stratum,ocr_scan,range_only,3.0,77.5,82.27
+42,Singh,1999,"Traffic constables, 4-6 y",0,67,57,other,,"traffic police (constables, Pune traffic branch)",ocr_scan;exposure_years_stratum,ocr_scan,range_only,5.0,77.5,84.49
+42,Singh,1999,"Traffic constables, 6-8 y",0,62,53,other,,"traffic police (constables, Pune traffic branch)",ocr_scan;exposure_years_stratum,ocr_scan,range_only,7.0,77.5,85.95

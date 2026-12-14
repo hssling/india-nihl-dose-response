@@ -1,0 +1,54 @@
+study_no,author,year,group,is_control,n,cases,definition,age,sector,flags,source_type,noise_metric,L,L_low,L_high,L_source
+P38528033,Manar,2024,Tempo drivers (exposed): diesel + CNG,0,150,76,PTA,,3-wheeler tempo drivers (road transport),,full_text,range_only,85.12,83.99,86.26,midpoint
+P39618895,Bandyopadhyay,2024,Airport employees (all strata),0,212,16,HF,34.1,"Airport (airfield, terminal, office)",,full_text,range_only,71.55,56.6,86.5,midpoint
+P42891279,Bandyopadhyay,2026,CTC room,0,134,60,HF,,Black tea processing factories (6),,full_text,LAeq8h_mean,85.3,82.0,86.0,mean
+P42891279,Bandyopadhyay,2026,Withering room,0,39,11,HF,,Black tea processing factories (6),,full_text,LAeq8h_mean,80.7,70.0,84.0,mean
+P42891279,Bandyopadhyay,2026,Drying room,0,29,3,HF,,Black tea processing factories (6),,full_text,LAeq8h_mean,72.8,66.0,74.0,mean
+P42891279,Bandyopadhyay,2026,Sorting room,0,26,2,HF,,Black tea processing factories (6),,full_text,LAeq8h_mean,66.7,62.0,74.0,mean
+P42891279,Bandyopadhyay,2026,Packing room,0,29,4,HF,,Black tea processing factories (6),,full_text,LAeq8h_mean,66.5,60.0,74.0,mean
+P42891279,Bandyopadhyay,2026,Maintenance staff,0,16,6,HF,,Black tea processing factories (6),,full_text,LAeq8h_mean,85.1,55.0,93.0,mean
+P42891279,Bandyopadhyay,2026,Administrative office staff (reference),1,39,4,HF,,Black tea processing factories (6),,full_text,LAeq8h_mean,60.6,50.0,66.0,mean
+05,Dube,2011,"Ginning+pressing workers, all exposed",0,200,188,HF,35.0,Cotton ginning,,full_text,range_only,97.5,89.0,106.0,midpoint
+09,Kerketta,2012,"Area: Work zone W (quarry, COBP, LOPP, HEMMs)",0,262,40,HF,42.53,Open-cast chromite mine,,full_text,range_only,75.28,54.79,100.56,mean
+09,Kerketta,2012,"Area: Industrial area A (maintenance, store yard, QC)",0,128,26,HF,44.41,Open-cast chromite mine,,full_text,Leq_spot_mean,60.94,53.31,72.29,mean
+09,Kerketta,2012,"Area: Commercial area B (admin, weigh bridge, project)",0,65,12,HF,45.71,Open-cast chromite mine,,full_text,Leq_spot_mean,66.13,58.33,78.65,mean
+09,Kerketta,2012,"Area: Residential area C (gate, canteen, guest houses, training)",0,20,3,HF,47.4,Open-cast chromite mine,,full_text,Leq_spot_mean,64.25,57.91,72.86,mean
+09,Kerketta,2012,"Area: Silence zone D (hospital, arm guards)",0,25,2,HF,44.44,Open-cast chromite mine,,full_text,Leq_spot_mean,62.58,59.46,67.02,mean
+10,Singh,2024,Food industry (81-90 dBA),0,189,86,HF,,Food manufacturing,,full_text,range_only,85.5,81.0,90.0,midpoint
+10,Singh,2024,Automobile industry (81-90 dBA),0,29,16,HF,,Automobile,,full_text,range_only,85.5,81.0,90.0,midpoint
+10,Singh,2024,Spare-part manufacturing (81-90 dBA),0,57,27,HF,,Spare parts manufacturing,,full_text,range_only,85.5,81.0,90.0,midpoint
+10,Singh,2024,Combine manufacturing (81-90 dBA),0,22,12,HF,,Combine (harvester) manufacturing,,full_text,range_only,85.5,81.0,90.0,midpoint
+10,Singh,2024,Iron mill (91-100 dBA),0,63,37,HF,,Iron mills,,full_text,range_only,95.5,91.0,100.0,midpoint
+11,Subramaniam,2024,All power loom weaving workers,0,123,88,HF,37.23,Power loom weaving (textile),,full_text,LAeq8h_mean,97.85,93.78,107.25,mean
+23,Edward,2016,All noise-exposed plywood workers,0,111,57,other,,plywood industry,,full_text,Leq_spot_mean,80.5,77.7,83.5,mean
+24,Ranga,2014,Office workers (low-noise reference),1,22,4,HF,,textile and hard-strip rolling mills,,full_text,range_only,67.1,64.8,69.4,midpoint
+24,Ranga,2014,Machinery operators,0,46,22,HF,,textile and hard-strip rolling mills,,full_text,range_only,88.8,87.3,90.3,midpoint
+24,Ranga,2014,"Helpers (gardeners, sweepers, peons)",0,32,12,HF,,textile and hard-strip rolling mills,,full_text,range_only,79.85,76.7,83.0,midpoint
+27,Goteti,2015,Test group exposed 85-105 dB,0,100,100,other,,"heavy metal industry (shells, press shop, cryogenic, heat exchangers, welding etc.)",,full_text,range_only,95.0,85.0,105.0,midpoint
+33,Kumar,2005,Tractor-driving farmers (TDF),0,50,24,other,34.06,agriculture (tractor driving farmers),,full_text,range_only,100.0,90.0,110.0,midpoint
+35,Singh,2018,Carpet alignment,0,10,9,other,32.2,handicraft: carpet alignment,,full_text,LAeq8h_mean,97.62,95.7,100.4,mean
+35,Singh,2018,Carpet trimming,0,10,5,other,32.1,handicraft: carpet trimming,,full_text,LAeq8h_mean,89.55,87.2,91.8,mean
+35,Singh,2018,Wood carving,0,10,8,other,33.1,handicraft: wood carving,,full_text,LAeq8h_mean,93.19,89.9,98.5,mean
+35,Singh,2018,Wood turning,0,10,9,other,31.8,handicraft: wood turning,,full_text,LAeq8h_mean,99.85,97.3,102.6,mean
+35,Singh,2018,Imitation jewelry,0,10,10,other,30.6,handicraft: imitation jewelry,,full_text,LAeq8h_mean,105.6,103.3,107.8,mean
+35,Singh,2018,Stone carving,0,10,6,other,30.3,handicraft: stone carving,,full_text,LAeq8h_mean,92.39,89.5,95.6,mean
+36,Dewangan,2023,Tractor drivers,0,30,15,HF,,agriculture (tractor drivers),abstract_only,abstract_only,range_only,94.6,91.7,97.5,midpoint
+38,Patel,2008,Dana bazaar (wholesale grain market) workers,0,70,35,HF,,grain market (dana bazaar),,full_text,Leq_spot_mean,68.0,62.0,80.0,mean
+38,Patel,2008,Dal mill workers (packaging/polishing/splitting/grinding),0,90,66,HF,,pulse processing (dal mill),,full_text,range_only,82.0,68.0,96.0,midpoint
+38,Patel,2008,"Control subjects (quiet-area residents, bank/govt office)",1,50,8,HF,,bank/government office (controls),,full_text,Leq_spot_mean,56.0,52.0,60.0,mean
+40,Tripathy,2017,Operator,0,57,43,PTA,,opencast bauxite mine,,full_text,range_only,100.0,90.0,110.0,midpoint
+40,Tripathy,2017,Charge man,0,58,27,PTA,,opencast bauxite mine,,full_text,range_only,82.5,75.0,90.0,midpoint
+40,Tripathy,2017,Technician,0,92,12,PTA,,opencast bauxite mine,,full_text,range_only,82.5,75.0,90.0,midpoint
+40,Tripathy,2017,Foreman,0,24,3,PTA,,opencast bauxite mine,,full_text,range_only,82.5,75.0,90.0,midpoint
+40,Tripathy,2017,GET (graduate engineering trainee),0,12,0,PTA,,opencast bauxite mine,,full_text,range_only,82.5,75.0,90.0,midpoint
+40,Tripathy,2017,Senior manager (SRM),0,2,0,PTA,,opencast bauxite mine,,full_text,range_only,82.5,75.0,90.0,midpoint
+41,Narasimhan,2022,"Mill workers, exposure <=10 y",0,27,18,PTA,,rice and flour mills,exposure_years_stratum,full_text,range_only,81.05,59.3,102.8,midpoint
+41,Narasimhan,2022,"Mill workers, exposure 11-20 y",0,32,21,PTA,,rice and flour mills,exposure_years_stratum,full_text,range_only,81.05,59.3,102.8,midpoint
+41,Narasimhan,2022,"Mill workers, exposure 21-30 y",0,27,19,PTA,,rice and flour mills,exposure_years_stratum,full_text,range_only,81.05,59.3,102.8,midpoint
+41,Narasimhan,2022,"Mill workers, exposure >30 y",0,21,19,PTA,,rice and flour mills,exposure_years_stratum,full_text,range_only,81.05,59.3,102.8,midpoint
+42,Singh,1999,"Traffic constables, < 2 y service",0,63,38,other,,"traffic police (constables, Pune traffic branch)",ocr_scan;exposure_years_stratum,ocr_scan,range_only,77.5,65.0,90.0,midpoint
+42,Singh,1999,"Traffic constables, 2-4 y",0,229,194,other,,"traffic police (constables, Pune traffic branch)",ocr_scan;exposure_years_stratum,ocr_scan,range_only,77.5,65.0,90.0,midpoint
+42,Singh,1999,"Traffic constables, 4-6 y",0,67,57,other,,"traffic police (constables, Pune traffic branch)",ocr_scan;exposure_years_stratum,ocr_scan,range_only,77.5,65.0,90.0,midpoint
+42,Singh,1999,"Traffic constables, 6-8 y",0,62,53,other,,"traffic police (constables, Pune traffic branch)",ocr_scan;exposure_years_stratum,ocr_scan,range_only,77.5,65.0,90.0,midpoint
+43,Dhere,2009,Saw mill workers (10 mills),0,250,70,other,,saw mills,abstract_only,abstract_only,Leq_spot_mean,98.7,,,mean
+43,Dhere,2009,Printing press workers (10 presses),0,170,22,other,,printing presses,abstract_only,abstract_only,Leq_spot_mean,101.4,,,mean

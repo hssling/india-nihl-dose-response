@@ -12,15 +12,16 @@ Medical Sciences and Research Hospital, Tumakuru, India.
 
 ## Status: please read
 
-Release `v0.1.1-protocol` (archived on Zenodo) is a **time-stamped public deposit of the analysis plan**. It has the same protocol and data as `v0.1.0-protocol` (13 December 2026), which Zenodo failed to archive; v0.1.1 adds only Zenodo metadata (`.zenodo.json`). It is **not** a formal registry
-entry (PROSPERO, OSF Registries).
-- **What came before the deposit:** searching, screening and data extraction were completed before the protocol was
-  written. That is why PROSPERO could not be used.
-- **What had not been computed:** no pooled estimate, model or curve had been computed when the protocol was
-  deposited.
-- **Changes:** any later change is logged in [`docs/DEVIATIONS.md`](docs/DEVIATIONS.md).
+**Releases:**
+- **`v0.1.1-protocol`** (13 December 2026, doi:10.5281/zenodo.25159074) is the time-stamped public deposit of the analysis plan and the first-reviewer extraction sheet (`extraction_master_v1.csv`). It is not a formal registry entry. Searching, screening and extraction were completed before the protocol was written. No pooled estimate, model or curve had been computed.
+- **`v0.2.0`** (14 December 2026) adds the corrected extraction sheet (`extraction_master_v2.csv`). It also adds the analysis datasets built from it and the analysis code, tested on simulated outcomes only. **No model had been run on the real outcomes at this release.**
 
-Full details are in section 0 of [`PROTOCOL_v1.md`](PROTOCOL_v1.md).
+**How v2 differs from v1:**
+- **Second review:** a second reviewer (SB) independently re-extracted every included primary study in two rounds, and re-screened a sample of exclusions.
+- **Final check:** all data rows were then audited automatically and re-read independently.
+- **Corrections:** every change from v1 to v2 is written as code in `src/05_apply_review_corrections.py` and logged with its reason in [`docs/DEVIATIONS.md`](docs/DEVIATIONS.md). v1 is never edited.
+
+Protocol details are in section 0 of [`PROTOCOL_v1.md`](PROTOCOL_v1.md).
 
 ## Contents
 
@@ -33,6 +34,13 @@ Full details are in section 0 of [`PROTOCOL_v1.md`](PROTOCOL_v1.md).
 | `src/01_verify_extraction.py` | Checks every extracted number against the source text (needs the full texts, which are not shipped) |
 | `search/` | PubMed, Europe PMC and Crossref records, the search scripts, and the full-text retrieval log |
 | `docs/KILLCHECK_2026-12-13.md` | Pre-protocol feasibility note |
+| `data_extraction/extraction_master_v2.csv` | Corrected sheet: 34 included studies (147 data rows), 20 excluded (v0.2.0) |
+| `src/05_apply_review_corrections.py` | Every v1 → v2 correction, with its reason |
+| `src/04_*`, `src/07_*`, `data_extraction/second_review_*.csv` | Second-reviewer comparisons (rounds 1 and 2) |
+| `src/08_final_extraction_audit.py`, `data_extraction/final_audit_findings.csv` | Final automated audit and its remaining (accepted) findings |
+| `docs/SECOND_REVIEW_AGREEMENT.md`, `docs/FINAL_EXTRACTION_CHECK_FOR_RESOLUTION.md` | Agreement report and the final-check decisions |
+| `src/10_build_analysis_sets.py`, `data_analysis/*.csv` | Protocol section-7 analysis sets and definition categories |
+| `src/11_dose_response_model.py`, `docs/MODEL_SIMULATION_CHECK.md` | Bayesian models (NumPyro); simulated-outcome recovery check |
 | `verify.py` | Consistency checks (run on every push) |
 
 **Full texts are not included.** Source articles are not redistributed, for copyright reasons. Each data row

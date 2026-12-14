@@ -1,0 +1,41 @@
+study_no,group,n,cases,comment
+4,All employees,278,85,"Abstract only; full text unavailable. Noise cutoff reported, but no measurement method or mean. Overall count derived from exposed and non-exposed groups in abstract."
+05,Pressing section,90,,Noise monitored with Type 4436 dosimeter. Pressing 89–106 dBA; ginning 95–103 dBA. No section mean reported. Paper reports additional frequency-specific outcomes.
+05,Ginning section,110,,Noise monitored with Type 4436 dosimeter. Pressing 89–106 dBA; ginning 95–103 dBA. No section mean reported. Paper reports additional frequency-specific outcomes.
+10,All industrial workers (PTA),360,178,"Noise measured with SL101 sound-level meter and iNVH app; exposure bands 81–100 dB(A), no overall Leq mean. Industry and noise rows overlap. DPOAE outcome separately reported as 241/360 (67%); not used as main definition."
+10,Noise band 81–90 dB(A),297,141,"Noise measured with SL101 sound-level meter and iNVH app; exposure bands 81–100 dB(A), no overall Leq mean. Industry and noise rows overlap."
+10,Noise band 91–100 dB(A),63,37,"Noise measured with SL101 sound-level meter and iNVH app; exposure bands 81–100 dB(A), no overall Leq mean. Industry and noise rows overlap."
+11,Noise category <95 dB(A),3,,"8-h TWA mean 97.85 dBA, range 93.78–107.25. Fifteen hourly measurements over 8 h. Strata overlap; subgroup cases not reported. Table 2 side counts/percentages inconsistent."
+11,Noise category ≥95 dB(A),120,,"8-h TWA mean 97.85 dBA, range 93.78–107.25. Fifteen hourly measurements over 8 h. Strata overlap; subgroup cases not reported. Table 2 side counts/percentages inconsistent."
+14,All IAF personnel,1000,229,Noise mean and method not reported. Duration strata separated by personnel type.
+14,Technical personnel,760,199,Noise mean and method not reported. Duration strata separated by personnel type.
+14,Non-technical personnel,240,30,Noise mean and method not reported. Duration strata separated by personnel type.
+18,All spinning-mill workers,867,278,"Noise measured with Metravi SL-4010; >90 vs ≤90 dB categories, no mean/range. Paper also reports workday and work-hour strata."
+18,Age 25–35 y,262,56,"Noise measured with Metravi SL-4010; >90 vs ≤90 dB categories, no mean/range. Paper also reports workday and work-hour strata."
+18,Age 36–45 y,343,92,"Noise measured with Metravi SL-4010; >90 vs ≤90 dB categories, no mean/range. Paper also reports workday and work-hour strata."
+18,Age 46–55 y,216,100,"Noise measured with Metravi SL-4010; >90 vs ≤90 dB categories, no mean/range. Paper also reports workday and work-hour strata."
+18,Age 56–65 y,46,30,"Noise measured with Metravi SL-4010; >90 vs ≤90 dB categories, no mean/range. Paper also reports workday and work-hour strata."
+24,All industrial workers,100,39,"Age and job-type splits refer to same cohort. Job-specific case counts unavailable. Exposure reported as 8–12 h/day; noise values vary by sector/job. Age-stratum cases sum to 38, one fewer than overall 39%."
+24,Age 19–25 y,16,2,Age and job-type splits refer to same cohort. Job-specific case counts unavailable. Exposure reported as 8–12 h/day; noise values vary by sector/job.
+24,Age 26–30 y,16,1,Age and job-type splits refer to same cohort. Job-specific case counts unavailable. Exposure reported as 8–12 h/day; noise values vary by sector/job.
+24,Age 31–35 y,20,10,Age and job-type splits refer to same cohort. Job-specific case counts unavailable. Exposure reported as 8–12 h/day; noise values vary by sector/job.
+24,Age 36–40 y,18,14,Age and job-type splits refer to same cohort. Job-specific case counts unavailable. Exposure reported as 8–12 h/day; noise values vary by sector/job.
+24,Age 41–45 y,10,2,Age and job-type splits refer to same cohort. Job-specific case counts unavailable. Exposure reported as 8–12 h/day; noise values vary by sector/job.
+24,Age 46–50 y,10,6,Age and job-type splits refer to same cohort. Job-specific case counts unavailable. Exposure reported as 8–12 h/day; noise values vary by sector/job.
+24,Age >50 y,10,3,Age and job-type splits refer to same cohort. Job-specific case counts unavailable. Exposure reported as 8–12 h/day; noise values vary by sector/job.
+35,Exposed handicraft workers,60,,"Craft-specific Lex,8h means/ranges shown on subgroup rows. Paper reports hearing-handicap categories, not a unified hearing-loss case count. Mean work experience 10.75±6.53 y; handicap data not equivalent to case count."
+40,Experience <5 y,26,0,"Workers total n=247, 85 cases; occupation and experience rows are overlapping splits. Noise values are workstation ranges, not means."
+40,Experience 5–10 y,50,5,"Workers total n=247, 85 cases; occupation and experience rows are overlapping splits. Noise values are workstation ranges, not means."
+40,Experience 10–15 y,58,16,"Workers total n=247, 85 cases; occupation and experience rows are overlapping splits. Noise values are workstation ranges, not means."
+40,Experience 15–20 y,37,16,"Workers total n=247, 85 cases; occupation and experience rows are overlapping splits. Noise values are workstation ranges, not means."
+40,Experience 20–25 y,17,8,"Workers total n=247, 85 cases; occupation and experience rows are overlapping splits. Noise values are workstation ranges, not means."
+40,Experience 25–30 y,33,18,"Workers total n=247, 85 cases; occupation and experience rows are overlapping splits. Noise values are workstation ranges, not means."
+40,Experience 30–35 y,20,16,"Workers total n=247, 85 cases; occupation and experience rows are overlapping splits. Noise values are workstation ranges, not means."
+40,Experience 35–40 y,6,6,"Workers total n=247, 85 cases; occupation and experience rows are overlapping splits. Noise values are workstation ranges, not means."
+41,Exposed rice/flour mill workers,107,77,"Experience mean 20.76±11.89 y, range 2–47. Paper also reports 27 bilateral notches. Noise range is across rice/flour mills. 77 WHO mild/moderate cases derived from 67 mild + 10 moderate; prevalence computed."
+42,All traffic constables,421,342,Same 421 constables split by age/service. Traffic noise levels reported by location/vehicle; no measurement method or mean stated. Table II heading/text conflict for first service category.
+42,Age 21–30 y,114,90,Same 421 constables split by age/service. Traffic noise levels reported by location/vehicle; no measurement method or mean stated. Table II heading/text conflict for first service category.
+42,Age 31–40 y,210,173,Same 421 constables split by age/service. Traffic noise levels reported by location/vehicle; no measurement method or mean stated. Table II heading/text conflict for first service category.
+42,Age 41–50 y,74,60,Same 421 constables split by age/service. Traffic noise levels reported by location/vehicle; no measurement method or mean stated. Table II heading/text conflict for first service category.
+42,Age 51–60 y,23,19,Same 421 constables split by age/service. Traffic noise levels reported by location/vehicle; no measurement method or mean stated. Table II heading/text conflict for first service category.
+P42891279,All tea-factory workers,312,90,Job-area Leq means/ranges entered below; overall noise mean not reported. Mean age 34.1±9.6 y; job duration 10.7±8.8 y. Station rows overlap same cohort.

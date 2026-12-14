@@ -1,0 +1,10 @@
+study_no,first_author,year,group,check,field,detail
+08,Oliveira,2014,"All mine workers (plant operators, supervisors, helpers etc.)",B_arithmetic,prev_hl_pct,stated 38.16 vs 116/314 = 36.9
+09,Kerketta,2012,"Area: Work zone W (quarry, COBP, LOPP, HEMMs)",A_not_in_source,noise_mean_dBA,75.28 not found verbatim (row says computed)
+09,Kerketta,2012,Experience 5-10 y,A_not_in_source,exposure_years_mean,9.91 not found verbatim (row says computed)
+4,Dasgupta,2009,Non-exposed (below permissible level),A_not_in_source,n,43 not found verbatim (row says computed)
+29,Biswas,2018,All workers (NIHL count),D_completeness,hl_definition,cases without a definition
+30,Gupta,2015,All workers (NIHL count),D_completeness,hl_definition,cases without a definition
+31,Jain,2017,All workers (NIHL count),D_completeness,hl_definition,cases without a definition
+32,Rao,2015,All workers (NIHL count),D_completeness,hl_definition,cases without a definition
+14,Nair,2009,Trade: Pilot,E_overlap,n,"primary rows sum 760, years-stratum rows sum 1000"

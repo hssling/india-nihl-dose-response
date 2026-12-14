@@ -1,0 +1,33 @@
+study_no,author,year,sector,n,cases,definition,rows_summed,source_type,flags
+P23634321,Bhumika,2013,Shipbuilding (welders),276,17,HF,1,full_text,low_reliability
+P38528033,Manar,2024,3-wheeler tempo drivers (road transport),150,76,PTA,1,full_text,
+P39618895,Bandyopadhyay,2024,"Airport (airfield, terminal, office)",212,16,HF,1,full_text,
+P40029681,Mehrotra,2025,Long-distance truck drivers,200,101,PTA,1,full_text,
+P42891279,Bandyopadhyay,2026,Black tea processing factories (6),273,86,HF,6,full_text,
+P43073918,Tank,2026,"Open-cast lignite mining (machinery operation, maintenance, labour)",335,234,HF,1,full_text,
+05,Dube,2011,Cotton ginning,200,188,HF,1,full_text,
+08,Oliveira,2014,Open-cast iron ore mining,314,116,other,1,full_text,
+09,Kerketta,2012,Open-cast chromite mine,500,83,HF,5,full_text,
+10,Singh,2024,Food manufacturing,360,178,HF,5,full_text,
+11,Subramaniam,2024,Power loom weaving (textile),123,88,HF,1,full_text,
+14,Nair,2009,Military (Indian Air Force personnel),760,199,other,9,full_text,
+18,Norman,2023,Spinning mills (textile),867,278,PTA,2,full_text,
+4,Dasgupta,2009,heavy engineering industry,235,82,other,1,abstract_only,abstract_only
+22,Ghugare,2014,stone cutting at construction site,31,31,other,1,full_text,
+23,Edward,2016,plywood industry,111,57,other,1,full_text,
+24,Ranga,2014,textile and hard-strip rolling mills,78,34,HF,2,full_text,
+25,Solanki,2012,plastic weaving (power looms),50,42,other,1,full_text,
+27,Goteti,2015,"heavy metal industry (shells, press shop, cryogenic, heat exchangers, welding etc.)",100,100,other,1,full_text,
+28,Tekriwal,2012,textile mills,50,43,other,1,full_text,low_reliability
+33,Kumar,2005,agriculture (tractor driving farmers),50,24,other,1,full_text,
+35,Singh,2018,handicraft: carpet alignment,60,47,other,6,full_text,
+36,Dewangan,2023,agriculture (tractor drivers),30,15,HF,1,abstract_only,abstract_only
+38,Patel,2008,grain market (dana bazaar),160,101,HF,2,full_text,
+40,Tripathy,2017,opencast bauxite mine,247,85,PTA,7,full_text,
+41,Narasimhan,2022,rice and flour mills,107,77,PTA,4,full_text,exposure_years_stratum
+42,Singh,1999,"traffic police (constables, Pune traffic branch)",421,342,other,4,ocr_scan,exposure_years_stratum;ocr_scan
+43,Dhere,2009,saw mills,420,92,other,2,abstract_only,abstract_only
+29,Biswas,2018,Industrial,167,83,other,1,secondary_review,secondary_review
+30,Gupta,2015,Traffic police,150,33,other,1,secondary_review,secondary_review
+31,Jain,2017,Marble factory,30,14,other,1,secondary_review,secondary_review
+32,Rao,2015,Sugarcane industry,60,11,other,1,secondary_review,secondary_review

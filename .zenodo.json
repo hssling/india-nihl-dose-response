@@ -1,7 +1,7 @@
 {
-  "title": "Occupational noise level, exposure duration and hearing loss among Indian workers: protocol and verified extraction dataset for a systematic review and Bayesian dose-response meta-analysis",
+  "title": "Occupational noise level, exposure duration and hearing loss among Indian workers: protocol, double-checked extraction dataset and analysis code for a systematic review and Bayesian dose-response meta-analysis",
   "upload_type": "software",
-  "description": "<p>Time-stamped public deposit of the analysis protocol (PROTOCOL_v1.md), search records, and the verified data-extraction sheet (35 included studies, 132 data rows; 19 excluded studies with coded reasons) for a systematic review and Bayesian dose-response meta-analysis of occupational noise-induced hearing loss in India. This is not a formal registry entry. Searching, screening and extraction were completed before the protocol was written; no pooled estimate, model or dose-response curve had been computed at deposit. Later changes are logged in docs/DEVIATIONS.md.</p>",
+  "description": "<p>Version 0.2.0 (14 December 2026) of the public deposit for a systematic review and Bayesian dose-response meta-analysis of occupational noise-induced hearing loss in India. It adds to the protocol deposit (v0.1.1-protocol, doi:10.5281/zenodo.25159074) the corrected extraction sheet after independent double extraction by a second reviewer and a final audit (34 included studies, 147 data rows; 20 excluded), every correction written as code and logged with its reason (docs/DEVIATIONS.md), the analysis datasets built by the protocol's rules, and the analysis code tested on simulated outcomes. No model had been run on the real outcomes at this release.</p>",
   "creators": [
     {
       "name": "Siddalingaiah, H S",
@@ -13,8 +13,15 @@
       "affiliation": "Department of Otorhinolaryngology, Shridevi Institute of Medical Sciences and Research Hospital, Tumakuru, Karnataka, India"
     }
   ],
-  "keywords": ["noise-induced hearing loss", "occupational noise", "India", "dose-response meta-analysis", "systematic review", "protocol"],
+  "keywords": [
+    "noise-induced hearing loss",
+    "occupational noise",
+    "India",
+    "dose-response meta-analysis",
+    "systematic review",
+    "protocol"
+  ],
   "license": "MIT",
-  "version": "0.1.1-protocol",
+  "version": "0.2.0",
   "language": "eng"
 }

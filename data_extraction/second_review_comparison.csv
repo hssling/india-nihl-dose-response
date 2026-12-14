@@ -1,0 +1,62 @@
+study_no,master_group,reviewer_group,field,master,reviewer,agree
+19,Work experience 1-5 y,Work experience 1–5 years,n,298,298,yes
+19,Work experience 1-5 y,Work experience 1–5 years,n_hl,29,29,yes
+19,Work experience 1-5 y,Work experience 1–5 years,exposure_years_low,1,1,yes
+19,Work experience 1-5 y,Work experience 1–5 years,exposure_years_high,5,5,yes
+19,Work experience 6-10 y,Work experience 6–10 years,n,160,160,yes
+19,Work experience 6-10 y,Work experience 6–10 years,n_hl,18,18,yes
+19,Work experience 6-10 y,Work experience 6–10 years,exposure_years_low,6,6,yes
+19,Work experience 6-10 y,Work experience 6–10 years,exposure_years_high,10,10,yes
+19,Work experience 11-15 y,Work experience 11–15 years,n,23,23,yes
+19,Work experience 11-15 y,Work experience 11–15 years,n_hl,10,10,yes
+19,Work experience 11-15 y,Work experience 11–15 years,exposure_years_low,11,11,yes
+19,Work experience 11-15 y,Work experience 11–15 years,exposure_years_high,15,15,yes
+19,Work experience 16-20 y,Work experience 16–20 years,n,8,8,yes
+19,Work experience 16-20 y,Work experience 16–20 years,n_hl,5,5,yes
+19,Work experience 16-20 y,Work experience 16–20 years,exposure_years_low,16,16,yes
+19,Work experience 16-20 y,Work experience 16–20 years,exposure_years_high,20,20,yes
+19,Work experience 21-30 y,Work experience 21–30 years,n,11,11,yes
+19,Work experience 21-30 y,Work experience 21–30 years,n_hl,4,4,yes
+19,Work experience 21-30 y,Work experience 21–30 years,exposure_years_low,21,21,yes
+19,Work experience 21-30 y,Work experience 21–30 years,exposure_years_high,30,30,yes
+23,All noise-exposed plywood workers,All plywood-industry workers,n,111,111,yes
+23,All noise-exposed plywood workers,All plywood-industry workers,n_hl,57,57,yes
+23,All noise-exposed plywood workers,All plywood-industry workers,noise_mean_dBA,80.5,80.5,yes
+23,All noise-exposed plywood workers,All plywood-industry workers,noise_low_dBA,77.7,77.7,yes
+23,All noise-exposed plywood workers,All plywood-industry workers,noise_high_dBA,83.5,83.5,yes
+23,All noise-exposed plywood workers,All plywood-industry workers,age_mean,,46.35,NO
+27,Test group exposed 85-105 dB,Noise-exposed heavy-metal industry workers,n,100,100,yes
+27,Test group exposed 85-105 dB,Noise-exposed heavy-metal industry workers,n_hl,100,100,yes
+27,Test group exposed 85-105 dB,Noise-exposed heavy-metal industry workers,noise_low_dBA,85,83,NO
+27,Test group exposed 85-105 dB,Noise-exposed heavy-metal industry workers,noise_high_dBA,105,105,yes
+27,Test group exposed 85-105 dB,Noise-exposed heavy-metal industry workers,exposure_years_low,10,10,yes
+27,Test group exposed 85-105 dB,Noise-exposed heavy-metal industry workers,exposure_years_high,30,30,yes
+27,"Control (nearby quarters, no workplace noise)",(no row),n,100,,NO
+28,Textile workers (exposed),Textile workers exposed to noise,n,50,50,yes
+28,Textile workers (exposed),Textile workers exposed to noise,n_hl,43,,NO
+28,Textile workers (exposed),Textile workers exposed to noise,noise_mean_dBA,106,,NO
+28,Controls (no noise exposure),(no row),n,50,,NO
+33,Tractor-driving farmers (TDF),Tractor-driving farmers (TDFs),n,50,50,yes
+33,Tractor-driving farmers (TDF),Tractor-driving farmers (TDFs),n_hl,24,24,yes
+33,Tractor-driving farmers (TDF),Tractor-driving farmers (TDFs),noise_low_dBA,90,90,yes
+33,Tractor-driving farmers (TDF),Tractor-driving farmers (TDFs),noise_high_dBA,110,110,yes
+33,Tractor-driving farmers (TDF),Tractor-driving farmers (TDFs),exposure_years_mean,12.76,12.76,yes
+33,Tractor-driving farmers (TDF),Tractor-driving farmers (TDFs),age_mean,34.06,34.06,yes
+33,Non-tractor-driving farmers (NTDF),"Non-tractor-driving farmers (NTDFs), control",n,50,50,yes
+33,Non-tractor-driving farmers (NTDF),"Non-tractor-driving farmers (NTDFs), control",n_hl,15,14,NO
+33,Non-tractor-driving farmers (NTDF),"Non-tractor-driving farmers (NTDFs), control",age_mean,33.02,,NO
+36,Tractor drivers,Tractor drivers,n,30,30,yes
+36,Tractor drivers,Tractor drivers,n_hl,15,15,yes
+36,Tractor drivers,Tractor drivers,noise_low_dBA,91.7,91.7,yes
+36,Tractor drivers,Tractor drivers,noise_high_dBA,97.5,97.5,yes
+36,Control group,Control group,n,30,30,yes
+36,Control group,Control group,n_hl,3,3,yes
+43,Saw mill workers (10 mills),Saw-mill workers,n,250,250,yes
+43,Saw mill workers (10 mills),Saw-mill workers,n_hl,70,70,yes
+43,Saw mill workers (10 mills),Saw-mill workers,noise_mean_dBA,98.7,79.3,NO
+43,Printing press workers (10 presses),Printing-press workers,n,170,170,yes
+43,Printing press workers (10 presses),Printing-press workers,n_hl,22,22,yes
+43,Printing press workers (10 presses),Printing-press workers,noise_mean_dBA,101.4,90.2,NO
+P43073918,Noise-exposed mine workers (all),All noise-exposed mineworkers,n,335,335,yes
+P43073918,Noise-exposed mine workers (all),All noise-exposed mineworkers,n_hl,234,,NO
+P43073918,Noise-exposed mine workers (all),All noise-exposed mineworkers,age_mean,51,51,yes

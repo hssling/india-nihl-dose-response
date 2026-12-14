@@ -1,0 +1,3 @@
+study_no,author,year,group,is_control,n,cases,definition,age,sector,flags,source_type,noise_metric,L,L_low,L_high,L_source
+18,Norman,2023,Workplace noise >=91 dB,0,722,265,PTA,,Spinning mills (textile),,full_text,range_only,91.0,91.0,,single_bound
+18,Norman,2023,Workplace noise <=90 dB,0,145,13,PTA,,Spinning mills (textile),,full_text,range_only,90.0,,90.0,single_bound

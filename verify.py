@@ -6,6 +6,9 @@
 3. Only one prevalence/count arithmetic mismatch exists (study 08, an error in the source paper).
 4. The second-reviewer random sample in the protocol is reproduced by its stated seed.
 5. No source full texts are present in the repository.
+6. Applying the logged corrections (src/05_apply_review_corrections.py) to v1 gives exactly the committed
+   extraction_master_v2.csv, with the stated counts (34 included / 20 excluded studies, 147 included rows).
+7. Rebuilding the analysis sets from v2 (src/10_build_analysis_sets.py) gives exactly the committed data_analysis/.
 
 Needs only the Python standard library.  `python verify.py --selftest` corrupts one value in a temporary copy
 and confirms that check 1 catches it.
@@ -20,6 +23,7 @@ import tempfile
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 MASTER = os.path.join(ROOT, "data_extraction", "extraction_master_v1.csv")
+MASTER_V2 = os.path.join(ROOT, "data_extraction", "extraction_master_v2.csv")
 PROTOCOL = os.path.join(ROOT, "PROTOCOL_v1.md")
 results = []
 
@@ -81,6 +85,24 @@ def main(master_path=MASTER):
     stray = [f for f in glob.glob(os.path.join(ROOT, "**", "*"), recursive=True)
              if f.lower().endswith((".pdf", ".xml")) or os.sep + "fulltexts" + os.sep in f]
     check("5 no source full texts in the repository", not stray, str(stray[:3]))
+
+    with tempfile.TemporaryDirectory() as td:
+        v2 = os.path.join(td, "v2.csv")
+        subprocess.run([sys.executable, "-I", os.path.join(ROOT, "src", "05_apply_review_corrections.py")],
+                       env=dict(os.environ, NIHL_MASTER_V2_OUT=v2), capture_output=True, text=True)
+        same = os.path.exists(v2) and rows(v2) == rows(MASTER_V2)
+        r2 = rows(MASTER_V2)
+        inc2 = [r for r in r2 if r["include"] == "yes"]
+        got2 = (len({r["study_no"] for r in inc2}), len({r["study_no"] for r in r2}) - len({r["study_no"] for r in inc2}),
+                len(inc2))
+        check("6 v2 = v1 + logged corrections; 34 in / 20 out / 147 rows", same and got2 == (34, 20, 147), str(got2))
+        sets = os.path.join(td, "sets")
+        subprocess.run([sys.executable, "-I", os.path.join(ROOT, "src", "10_build_analysis_sets.py")],
+                       env=dict(os.environ, NIHL_MASTER_V2=MASTER_V2, NIHL_SETS_OUT=sets), capture_output=True, text=True)
+        names = sorted(os.path.basename(f) for f in glob.glob(os.path.join(ROOT, "data_analysis", "*.csv")))
+        diff = [n for n in names if not os.path.exists(os.path.join(sets, n))
+                or rows(os.path.join(sets, n)) != rows(os.path.join(ROOT, "data_analysis", n))]
+        check("7 analysis sets rebuild identically from v2", bool(names) and not diff, f"{len(names)} files; differ {diff}")
 
     print(f"\n{sum(results)}/{len(results)} checks passed")
     return 0 if all(results) else 1
