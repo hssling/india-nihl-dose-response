@@ -1,6 +1,8 @@
 # Occupational noise and hearing loss among Indian workers: protocol and extraction dataset
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25159074.svg)](https://doi.org/10.5281/zenodo.25159074)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25180798.svg)](https://doi.org/10.5281/zenodo.25180798)
+
+**Cite the pre-analysis data deposit (v0.2.0) as:** Siddalingaiah HS, Balakrishna S. Occupational noise level, exposure duration and hearing loss among Indian workers: protocol, double-checked extraction dataset and analysis code for a systematic review and Bayesian dose-response meta-analysis (v0.2.0). Zenodo; 2026. doi:10.5281/zenodo.25180798
 
 **Cite the protocol deposit as:** Siddalingaiah HS, Balakrishna S. Occupational noise level, exposure duration and hearing loss among Indian workers: protocol and verified extraction dataset for a systematic review and Bayesian dose-response meta-analysis (v0.1.1-protocol). Zenodo; 2026. doi:10.5281/zenodo.25159074
 
@@ -14,7 +16,7 @@ Medical Sciences and Research Hospital, Tumakuru, India.
 
 **Releases:**
 - **`v0.1.1-protocol`** (13 December 2026, doi:10.5281/zenodo.25159074) is the time-stamped public deposit of the analysis plan and the first-reviewer extraction sheet (`extraction_master_v1.csv`). It is not a formal registry entry. Searching, screening and extraction were completed before the protocol was written. No pooled estimate, model or curve had been computed.
-- **`v0.2.0`** (14 December 2026) adds the corrected extraction sheet (`extraction_master_v2.csv`). It also adds the analysis datasets built from it and the analysis code, tested on simulated outcomes only. **No model had been run on the real outcomes at this release.**
+- **`v0.2.0`** (14 December 2026, doi:10.5281/zenodo.25180798) adds the corrected extraction sheet (`extraction_master_v2.csv`). It also adds the analysis datasets built from it and the analysis code, tested on simulated outcomes only. **No model had been run on the real outcomes at this release.**
 
 **How v2 differs from v1:**
 - **Second review:** a second reviewer (SB) independently re-extracted every included primary study in two rounds, and re-screened a sample of exclusions.
