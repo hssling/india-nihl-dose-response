@@ -26,12 +26,12 @@ P42891279,Bandyopadhyay,2026,Administrative office staff (reference),1,39,4,HF,,
 24,Ranga,2014,"Helpers (gardeners, sweepers, peons)",0,32,12,HF,,textile and hard-strip rolling mills,,full_text,range_only,79.85,76.7,83.0,midpoint
 27,Goteti,2015,Test group exposed 85-105 dB,0,100,100,other,,"heavy metal industry (shells, press shop, cryogenic, heat exchangers, welding etc.)",,full_text,range_only,95.0,85.0,105.0,midpoint
 33,Kumar,2005,Tractor-driving farmers (TDF),0,50,24,other,34.06,agriculture (tractor driving farmers),,full_text,range_only,100.0,90.0,110.0,midpoint
-35,Singh,2018,Carpet alignment,0,10,9,other,32.2,handicraft: carpet alignment,,full_text,LAeq8h_mean,97.62,95.7,100.4,mean
-35,Singh,2018,Carpet trimming,0,10,5,other,32.1,handicraft: carpet trimming,,full_text,LAeq8h_mean,89.55,87.2,91.8,mean
-35,Singh,2018,Wood carving,0,10,8,other,33.1,handicraft: wood carving,,full_text,LAeq8h_mean,93.19,89.9,98.5,mean
-35,Singh,2018,Wood turning,0,10,9,other,31.8,handicraft: wood turning,,full_text,LAeq8h_mean,99.85,97.3,102.6,mean
-35,Singh,2018,Imitation jewelry,0,10,10,other,30.6,handicraft: imitation jewelry,,full_text,LAeq8h_mean,105.6,103.3,107.8,mean
-35,Singh,2018,Stone carving,0,10,6,other,30.3,handicraft: stone carving,,full_text,LAeq8h_mean,92.39,89.5,95.6,mean
+35,Singh,2019,Carpet alignment,0,10,9,other,32.2,handicraft: carpet alignment,,full_text,LAeq8h_mean,97.62,95.7,100.4,mean
+35,Singh,2019,Carpet trimming,0,10,5,other,32.1,handicraft: carpet trimming,,full_text,LAeq8h_mean,89.55,87.2,91.8,mean
+35,Singh,2019,Wood carving,0,10,8,other,33.1,handicraft: wood carving,,full_text,LAeq8h_mean,93.19,89.9,98.5,mean
+35,Singh,2019,Wood turning,0,10,9,other,31.8,handicraft: wood turning,,full_text,LAeq8h_mean,99.85,97.3,102.6,mean
+35,Singh,2019,Imitation jewelry,0,10,10,other,30.6,handicraft: imitation jewelry,,full_text,LAeq8h_mean,105.6,103.3,107.8,mean
+35,Singh,2019,Stone carving,0,10,6,other,30.3,handicraft: stone carving,,full_text,LAeq8h_mean,92.39,89.5,95.6,mean
 36,Dewangan,2023,Tractor drivers,0,30,15,HF,,agriculture (tractor drivers),abstract_only,abstract_only,range_only,94.6,91.7,97.5,midpoint
 38,Patel,2008,Dana bazaar (wholesale grain market) workers,0,70,35,HF,,grain market (dana bazaar),,full_text,Leq_spot_mean,68.0,62.0,80.0,mean
 38,Patel,2008,Dal mill workers (packaging/polishing/splitting/grinding),0,90,66,HF,,pulse processing (dal mill),,full_text,range_only,82.0,68.0,96.0,midpoint

@@ -47,6 +47,7 @@ Protocol details are in section 0 of [`PROTOCOL_v1.md`](PROTOCOL_v1.md).
 | `src/11_dose_response_model.py`, `docs/MODEL_SIMULATION_CHECK.md` | Bayesian models (NumPyro); simulated-outcome recovery check |
 | `src/11_*`–`src/14_*`, `src/18_*`, `data_analysis/results/`, `docs/RESULTS_SUMMARY.md` | Real-outcome fits (main, sensitivity, leave-one-out), pooled prevalence and contrasts, frequentist checks, LFK index, results summary |
 | `docs/ROB_APPRAISAL_GUIDE.md`, `src/16_*`, `src/17_*`, `data_analysis/rob_*` | Risk-of-bias rules, both reviewers' answers (Reviewer 1 with evidence quotes), the settled disagreements and the final appraisal |
+| `src/19_figures.py` | Figures 1–4 (PRISMA flow, noise and years dose–response curves refitted with the reported seed, prevalence forest plot); writes to `manuscript/figures/` |
 | `verify.py` | Consistency checks (run on every push) |
 
 **Full texts are not included.** Source articles are not redistributed, for copyright reasons. Each data row

@@ -20,6 +20,8 @@ STUDY_CORRECTIONS = {
 FIELD_CORRECTIONS = {
     ("22", "first_author"): ("Ghugare", "publisher (Crossref) author order lists Ghugare BW first; Basu 2022 cited "
                                         "the paper as Aboobackr R, Ghugare BW, Dinkar MR"),
+    ("35", "year"): ("2019", "publication year of the print issue (Ergonomics 2019;62(1):88-102, Crossref); 2018 was "
+                             "the online-first year. Found while building the reference list, 2026-12-14"),
 }
 
 # Rows the master left out, found in round 2 of the second review (2026-12-14). Study 40 (Tripathy 2017) Table 5 splits

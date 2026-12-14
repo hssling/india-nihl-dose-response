@@ -74,7 +74,8 @@ def pool(rows, seed=1):
 
 def sector_group(s):
     s = s.lower()
-    for key, words in (("mining/stone/quarry", ("mine", "mining", "quarry", "stone", "marble")),
+    for key, words in (("agriculture", ("agricultur", "tractor", "farm")),
+                       ("mining/stone/quarry", ("mine", "mining", "quarry", "stone", "marble")),
                        ("textile/weaving", ("textile", "loom", "weav", "carpet", "jute", "ginning", "spinning")),
                        ("transport/traffic/airport", ("traffic", "airport", "driver", "tempo", "railway", "bus")),
                        ("military", ("military", "army", "air force", "navy", "defence"))):
